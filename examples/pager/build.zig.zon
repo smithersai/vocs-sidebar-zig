@@ -1,0 +1,10 @@
+.{
+    .name = .pager,
+    .version = "0.0.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x5773d5e3c88c290a,
+    .dependencies = .{
+        .vocs_sidebar = .{ .path = "../vocs-sidebar-zig" },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "main.zig" },
+}
